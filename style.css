@@ -1,0 +1,251 @@
+
+/* GENEL AYARLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #11131b;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #191c28;
+    border-bottom: 1px solid #292d3c;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 27px;
+    color: #ffffff !important;
+    letter-spacing: 1px;
+}
+
+.navbar-brand span {
+    color: #f0b429;
+}
+
+.nav-link {
+    color: #c4c6d0 !important;
+    background: transparent;
+    border: none;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #f0b429 !important;
+}
+
+/* HERO ALANI */
+.hero-section {
+    background: linear-gradient(120deg, #252b42, #171923);
+    padding: 55px 40px;
+    border-radius: 18px;
+    border: 1px solid #34394d;
+}
+
+.hero-label {
+    color: #f0b429;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-section h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-section p:last-child {
+    color: #b7bac8;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+/* ARAMA VE FİLTRE */
+.filter-section {
+    background-color: #191c28;
+    border: 1px solid #292d3c;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.form-control,
+.form-select {
+    background-color: #252938;
+    border: 1px solid #3a4054;
+    color: #ffffff;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #9297a9;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #252938;
+    color: #ffffff;
+    border-color: #f0b429;
+    box-shadow: 0 0 0 0.2rem rgba(240, 180, 41, 0.15);
+}
+
+.form-select option {
+    background-color: #252938;
+    color: #ffffff;
+}
+
+/* KATALOG */
+.catalog-section h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.result-count {
+    color: #a3a7b7;
+    font-size: 14px;
+}
+
+/* İÇERİK KARTLARI */
+.movie-card {
+    background-color: #191c28;
+    border: 1px solid #292d3c;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+    border-color: #f0b429;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    background-color: #252938;
+}
+
+.movie-card-body {
+    padding: 16px;
+}
+
+.movie-card h3 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.movie-info {
+    color: #a3a7b7;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.movie-type {
+    display: inline-block;
+    background-color: #34394d;
+    color: #f0b429;
+    border-radius: 20px;
+    padding: 5px 11px;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.movie-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.movie-actions button {
+    flex: 1;
+    border-radius: 8px;
+    padding: 9px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.detail-btn {
+    background-color: #f0b429;
+    border: none;
+    color: #171923;
+    font-weight: bold;
+}
+
+.detail-btn:hover {
+    background-color: #ffc94d;
+}
+
+.favorite-btn {
+    background-color: #292d3c;
+    border: 1px solid #444a60;
+    color: #ffffff;
+}
+
+.favorite-btn:hover {
+    background-color: #41475c;
+}
+
+/* DETAY PENCERESİ */
+.modal-content {
+    background-color: #191c28;
+    color: #ffffff;
+    border: 1px solid #34394d;
+}
+
+.modal-header {
+    border-bottom: 1px solid #34394d;
+}
+
+.modal-footer {
+    border-top: 1px solid #34394d;
+}
+
+.modal-body {
+    color: #c4c6d0;
+    line-height: 1.7;
+}
+
+/* ALT BİLGİ */
+footer {
+    color: #858a9b;
+    border-top: 1px solid #292d3c;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+/* YÜKLENİYOR GÖRÜNÜMÜ */
+.spinner-border {
+    color: #f0b429;
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 35px 22px;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .movie-poster {
+        height: 280px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}

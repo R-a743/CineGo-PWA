@@ -1,0 +1,23 @@
+
+{
+  "name": "CineGo - Film ve Dizi Keşfet",
+  "short_name": "CineGo",
+  "description": "Film ve dizileri keşfet, favorilerine ekle.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10101a",
+  "theme_color": "#6c5ce7",
+  "icons": [
+    {
+      "src": "./icons/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
